@@ -1,7 +1,7 @@
 {
   "name": "comp_3612_a3",
   "version": "1.0.0",
-  "description": "A web API built with Node.js that serves data bout painting, artists and galleries. The reponses are returned in JSON format.\r Error handling is included.",
+  "description": "A web API built with Node.js that serves data about painting, artists and galleries. The reponses are returned in JSON format.\r Error handling is included.",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
