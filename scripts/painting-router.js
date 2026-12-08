@@ -65,7 +65,7 @@ function handlePaintingsByTitle(app){
         const matches = paintings.filter(function(painting){
             return painting.title.toLowerCase().includes(text);
         });
-        helper.sendResults(response, matches, `No paintings found between ${request.params.text} in the title`);
+        helper.sendResults(response, matches, `No paintings found with ${request.params.text} in the title`);
     });
 }
 
@@ -83,7 +83,7 @@ function handlePaintingsByColor(app){
             });
             return matchingColour !== undefined;
         });
-        helper.sendResults(response, matches, `No paintings found between ${request.params.name} in the title`);
+        helper.sendResults(response, matches, `No paintings found with color ${request.params.name}`);
     });
 }
 
