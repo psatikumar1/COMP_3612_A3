@@ -6,20 +6,20 @@ const galleries = provider.galleries;
 
 
 function handleAllGalleries(app){
-    app.get("/api/galleries", function(required, response){
+    app.get("/api/galleries", function(request, response){
         //Send the whole galleries array
         response.json(galleries);
     });
 }
 
 function handleGalleriesByCountry(app){
-    app.get("/api/galleries/:country", function(required, response){
+    app.get("/api/galleries/:country", function(request, response){
         //So it doesnt throw unnecessary errors
-        const country = required.params.country.toLowerCase();
+        const country = request.params.country.toLowerCase();
         const matches = galleries.filter(function(gallery){
             return gallery.GalleryCountry.toLowerCase() === country;
         });
-        helper.sendResults(response, matches, `No galleries found from ${required.params.country}`);
+        helper.sendResults(response, matches, `No galleries found from ${request.params.country}`);
     });
 }
 

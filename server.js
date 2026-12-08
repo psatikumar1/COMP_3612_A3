@@ -12,6 +12,18 @@ const galleryRouter = require("./scripts/gallery-router.js");
 galleryRouter.handleAllGalleries(app);
 galleryRouter.handleGalleriesByCountry(app);
 
+
+//Paintings
+const paintingRouter = require("./scripts/painting-router.js");
+paintingRouter.handleAllPaintings(app);
+paintingRouter.handlePaintingsById(app);
+paintingRouter.handlePaintingsByGallery(app);
+paintingRouter.handlePaintingsByArtist(app);
+paintingRouter.handlePaintingsByYear(app);
+paintingRouter.handlePaintingsByTitle(app);
+paintingRouter.handlePaintingsByColor(app);
+
+
 //8090 for local testing
 let port = process.env.PORT || 8090;
 
