@@ -1,0 +1,24 @@
+{
+  "name": "comp_3612_a3",
+  "version": "1.0.0",
+  "description": "A web API built with Node.js that serves data bout painting, artists and galleries. The reponses are returned in JSON format.\r Error handling is included.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/psatikumar1/COMP_3612_A3.git"
+  },
+  "keywords": [],
+  "author": "Parth Satikumar",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/psatikumar1/COMP_3612_A3/issues"
+  },
+  "homepage": "https://github.com/psatikumar1/COMP_3612_A3#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
