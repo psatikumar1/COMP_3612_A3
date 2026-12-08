@@ -13,16 +13,16 @@ function handleAllArtists(app){
 }
 
 function handleArtistsByCountry(app){
-    app.get("/api/artists", function(required, response){
+    app.get("/api/artists/:country", function(required, response){
         //So it doesnt throw unnecessary errors
         const country = required.params.country.toLowerCase();
         const matches = artists.filter(function(artist){
             return artist.Nationality.toLowerCase() === country;
         });
+        helper.sendResults(response, matches, `No artists found from ${required.params.country}`);
     });
 }
 
-helper.sendResults(response, matches, `No artists found from ${req.params.country}`);
 
 module.exports = {
     handleAllArtists,

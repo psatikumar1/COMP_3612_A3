@@ -8,7 +8,7 @@ function readJsonFile(fileName){
     return parsedFile;
 }
 
-const paintings = readJsonFile("painting-nested.json");
+const paintings = readJsonFile("paintings-nested.json");
 const galleries = readJsonFile("galleries.json");
 const artists = readJsonFile("artists.json");
 
